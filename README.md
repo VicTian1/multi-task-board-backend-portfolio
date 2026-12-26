@@ -4,7 +4,7 @@ Spring Boot REST API backend for the **Multi-Task Board** full-stack task manage
 
 **Main Project / Frontend Repository:** https://github.com/VicTian1/multi-task-board-frontend
 
-> **Demo status:** The live demo is currently unavailable because Aiven retired its free MySQL tier. Screenshots and a drag-and-drop GIF are available in the frontend repository.
+> **Demo status:** The live demo is currently unavailable because Aiven retired its free MySQL tier on December 21, 2026. Screenshots and a drag-and-drop GIF are available in the frontend repository.
 
 ## Overview
 
