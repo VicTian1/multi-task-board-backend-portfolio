@@ -2,11 +2,9 @@
 
 Spring Boot REST API backend for the **Multi-Task Board** full-stack task management application.
 
-**Main Project / Frontend Repository:** https://github.com/VicTian1/multi-task-board-frontend  
-**Live Demo:** https://multi-task-board-frontend.vercel.app  
-**API Documentation:** https://multi-task-board-backend.onrender.com/swagger-ui/index.html
+**Main Project / Frontend Repository:** https://github.com/VicTian1/multi-task-board-frontend
 
-> **Note:** The production backend is hosted on a free-tier service and may take up to about a minute to wake after a period of inactivity.
+> **Demo status:** The live demo is currently unavailable because Aiven retired its free MySQL tier. Screenshots and a drag-and-drop GIF are available in the frontend repository.
 
 ## Overview
 
@@ -73,9 +71,7 @@ Centralized exception handling converts validation, application, and unexpected 
 
 ## API Documentation
 
-Interactive OpenAPI documentation is available through Swagger UI:
-
-**Swagger UI:** https://multi-task-board-backend.onrender.com/swagger-ui/index.html
+Interactive OpenAPI documentation is available through Swagger UI when the backend runs locally at `http://localhost:8080/swagger-ui/index.html`.
 
 Authentication and registration endpoints are publicly accessible. Task and label endpoints require a valid JWT.
 
@@ -141,6 +137,6 @@ The API will run locally on port `8080` by default.
 
 ## Deployment
 
-The production backend is containerized with Docker and deployed on Render. Database credentials, JWT secrets, and CORS origins are supplied through environment variables rather than committed credentials.
+The backend was containerized with Docker and deployed on Render. Database credentials, JWT secrets, and CORS origins were supplied through environment variables rather than committed credentials.
 
-The production service connects to a managed MySQL database hosted on Aiven.
+The deployed service connected to a managed MySQL database hosted on Aiven.
